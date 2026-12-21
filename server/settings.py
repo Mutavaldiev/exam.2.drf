@@ -136,7 +136,6 @@ MAILERS = {
 
 
 
-AUTH_USER_MODEL = 'accounts.CustomUser'
 
 
 
@@ -173,8 +172,11 @@ SPECTACULAR_SETTINGS = {
 from datetime import timedelta
 
 SIMPLE_JWT = {
-    'ACCESS_TOKEN_LIFETIME': timedelta(minutes=6),
+    'ACCESS_TOKEN_LIFETIME': timedelta(minutes=56),
     'REFRESH_TOKEN_LIFETIME': timedelta(days=7),
     'ROTATE_REFRESH_TOKENS': True,
     'BLACKLIST_AFTER_ROTATION': True,
 }
+
+
+AUTH_USER_MODEL = "my_web.CustomUser"
